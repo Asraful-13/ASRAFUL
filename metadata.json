@@ -1,0 +1,6 @@
+{
+  "name": "Itika Parvin",
+  "description": "Offline bilingual (Bengali & English) personal record-keeping app for personal information, health rewards, doctors, family, and bank details with PIN lock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
